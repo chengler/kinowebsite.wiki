@@ -20,7 +20,8 @@ Es gibt drei Newsletter
 Es fehlt [Issue #17](https://github.com/chengler/kinowebsite/issues/17) Bedienoberfläche und bessere Doku wäre gut.
 
 ## SONDERNEWSLETTER
-- - Der individuell anpassbare Sondernewsletter ist erreichbar über
+Nur der Vollständigkeit halber, gehört eigentlich zur Anwendungsdoku
+- Der individuell anpassbare Sondernewsletter ist erreichbar über
     - `https:/<myDomain>/newsletter/sondernewsletter/liste`
     - Die Testmail geht an die E-Mail Adresse des je angemeldeten users
     - der link ist im footer rechts unten

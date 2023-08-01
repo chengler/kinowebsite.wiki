@@ -2,6 +2,8 @@
 Auch wenn eine Kopie einer bereits bestehenden Kinowebsite angestrebt wird, ist Teil I, neue Website, nötig.
 1. neue Website
 2. [Kopie einer bestehende Installation](https://github.com/chengler/kinowebsite/wiki)
+3. [letzte Schritte](https://github.com/chengler/kinowebsite/wiki/Konfiguration-III)
+
 
 ## neue Website
 Folgende vier Dateien sind in `.gitignore` aufgeführt und müssen dennoch existieren. Bei dieser Arbeit helfen zwei Skripte 
@@ -44,3 +46,6 @@ Folgende Wert werden hier festgelegt:
 - SECRET_KEY = <string>
     - einen eigenen setzen
 - EMAIL_* verschiedene Parameter für das versenden der newsletter
+
+Ist keine Kopie einer bestehende Website geplant, kann gleich zu letzte Schritte gesprungen werden: 
+[letzte Schritte](https://github.com/chengler/kinowebsite/wiki/Konfiguration-III)

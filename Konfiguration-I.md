@@ -18,7 +18,7 @@ Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden ka
 - ..\mysite\configure_privat_settings.py ..\mysite\privat_settings.py
 
 #### newsletter_keys.py
-Hier werden die Schlüssel gespeichert, welche angemeldete Benutzer benötigen um aus dem System heraus Newsletter zu versenden. Mehr dazu unter [Newsletter](https://github.com/chengler/kinowebsite/wiki/Newsletter). Auch kann hier <user>@<host>:<Pfad zur kinowebseite> angegeben werden, welches von Skripten inm Ordner hostsharing genutzt werden kann.
+Hier werden die Schlüssel gespeichert, welche angemeldete Benutzer benötigen um aus dem System heraus Newsletter zu versenden. Mehr dazu unter [Newsletter](https://github.com/chengler/kinowebsite/wiki/Newsletter). Auch kann hier `<user>@<host>:<Pfad zur kinowebseite>` angegeben werden, welches von Skripten inm Ordner hostsharing genutzt werden kann.
 
 #### privat_settings.py
 

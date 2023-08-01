@@ -17,3 +17,14 @@ Es gibt drei Newsletter
     - `https://<myDomain>/newsletter/newsletter_hinweis/`  in der Voransicht zu sehenden Hinweis,
     - `https://<myDomain>/admin/filme/inhaltsseite/` welcher  im admin Backend erstellt wird
 Es fehlt [Issue #17](https://github.com/chengler/kinowebsite/issues/17) Bedienoberfläche und besser Doku wäre gut.
+
+## SONDERNEWSLETTER
+- - Der individuell anpassbare Sondernewsletter ist erreichbar über
+    - https://<myDomain>/newsletter/sondernewsletter/liste
+    - Die Testmail geht an die E-Mail Adresse des je angemeldeten users
+    - der link ist im footer rechts unten
+![sondernewsletter](https://github.com/chengler/kinowebsite/assets/18613366/69f45c25-6709-43a5-a66a-93a9d398c3a8)
+
+
+
+

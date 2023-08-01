@@ -4,7 +4,7 @@ Auch wenn eine Kopie einer bereits bestehenden Kinowebsite angestrebt wird, lohn
 2. [Kopie einer bestehende Installation](https://github.com/chengler/kinowebsite/wiki)
 
 ## neue Website
-Folgende vier Dateien sind in `.gitignore` aufgeführt und müssen händisch erstellt werden. 
+Folgende vier Dateien sind in `.gitignore` aufgeführt und müssen dennoch existieren:
 
 ### Favicon und Logo
 Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden kann:

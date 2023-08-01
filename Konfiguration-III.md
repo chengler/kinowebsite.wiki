@@ -3,7 +3,6 @@
 2. [Kopie einer bestehende Installation](https://github.com/chengler/kinowebsite/wiki)
 3. letzte Schritte
 
-## 
 in der Shell im `Hauptverzeichnis` werden nun folgende Befehle abgesetzt
 - python -m pip install --upgrade pip # instaliert die aktuele Version des Installationswerkzeuges pip
 - pip install -r requirements.txt     # installiert die benötigten Dajngo Module

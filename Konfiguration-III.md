@@ -16,3 +16,5 @@ in der Shell im `Hauptverzeichnis` werden nun folgende Befehle abgesetzt
     - In einer lokalen Installation muss in `privat_settings.py` `DEBUG=True` gesetzt sein
     - der Testserver ist unter [127.0.0.1:8000](http://127.0.0.1:8000/) ereichbar 
     - sein Backend unter: [127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
+### weiter gehts
+[mit dem Deployment](https://github.com/chengler/kinowebsite/wiki/Deployment)

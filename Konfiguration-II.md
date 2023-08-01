@@ -11,3 +11,7 @@ Für einen kompletten Clone der Originalseite werden weitere Dateien benötigt. 
 - `/static/lokal/` <- Logo und Favicon
 - `/media/CACHE/images/filme/` <- Die Grafiken zur Datenbank (Filmplakate)
 
+
+### weiter gehts
+[mit der Konfiguration III](https://github.com/chengler/kinowebsite/wiki/Konfiguration-III)
+

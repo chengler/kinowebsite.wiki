@@ -14,4 +14,4 @@ Wechseln Sie in den Ordner `kinoserver/hostsharing`. Dort finden sich Skripte, w
  - die `passenger_wsgi.py` wird an die richtige Stelle kopiert um vom Webserver ausgeführt zu werden.
 -  `~/doms/$DOMAIN/htdocs-ssl/.htaccess` <= Diese Datei sollte existieren und auf die verwendete Subdomain wie  'www'oder  'dev' verweisen
 ### weiter gehts
-[mit dem Deployment](https://github.com/chengler/kinowebsite/wiki/Forken)
+[mit dem Forken](https://github.com/chengler/kinowebsite/wiki/Forken)

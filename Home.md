@@ -1,5 +1,4 @@
 # Entwicklung
-- [Home](https://github.com/chengler/kinowebsite/wiki)
 - [Installation](https://github.com/chengler/kinowebsite/wiki/Installation)
 - [Konfiguration I](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
 - [Konfiguration II](https://github.com/chengler/kinowebsite/wiki/Konfiguration-II)

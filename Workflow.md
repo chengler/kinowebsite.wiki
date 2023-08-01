@@ -6,7 +6,7 @@ Der vorgeschlagene Workflow besteht aus drei Schritten
 
 # lokale Entwicklungsumgebung (hier VS-Code)
 ## Win11
-Laden sie Visual Studio Code (VS-Code) am besten über den Microsoft Store herunter. Dieser installier das Programm automatisch. Bitte verwechseln Sie Visual Studio Code nicht mit Visual Studio.
+Laden sie Visual Studio Code (VS-Code) am besten über den Microsoft Store herunter. Dieser installiert das Programm automatisch. Bitte verwechseln Sie Visual Studio Code nicht mit Visual Studio.
 Öffnen Sie VS-Code öffnen und sorgen dafür, dass folgende Extensions installiert sind (Ctrl+Shift+X):
 1.	[German Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-de)
 2.	[GitHub Pull Requests and Issues](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)

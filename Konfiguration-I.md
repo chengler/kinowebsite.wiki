@@ -47,5 +47,5 @@ Folgende Wert werden hier festgelegt:
     - einen eigenen setzen
 - EMAIL_* verschiedene Parameter für das versenden der newsletter
 
-Ist keine Kopie einer bestehende Website geplant, kann gleich zu letzte Schritte gesprungen werden: 
+Ist keine Kopie einer bestehende Website geplant, kann gleich zu Teil III gesprungen werden: 
 [letzte Schritte](https://github.com/chengler/kinowebsite/wiki/Konfiguration-III)

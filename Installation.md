@@ -4,7 +4,7 @@ Die empfohlene Dateistruktur besteht aus einem Hauptverzeichnis mit zwei Unterve
     - `pythonenv` # die virtuelle Python Umgebung
     - `kinowebseite` # das Django/Python Projekt
 
-## `pythonenv` sollte Python 3.11 als virtuelle Umgebung enthalten
+## `pythonenv` Python 3.11 als virtuelle Umgebung enthalten
 ### pythonenv unter win 11
 1. Installation
     -  Python 3.11 über den Windows Store installieren

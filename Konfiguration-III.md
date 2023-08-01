@@ -1,6 +1,6 @@
 # letzte Schritte
 1. [neue Website](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
-2. [Kopie einer bestehende Installation](https://github.com/chengler/kinowebsite/wiki)
+2. [Kopie einer bestehende Installation](https://github.com/chengler/kinowebsite/wiki/Konfiguration-II)
 3. letzte Schritte
 
 ## Python

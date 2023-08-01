@@ -22,13 +22,6 @@ Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >displa
 ### nutzen
 
 1.  `Strg-Shift-P > terminal` wechselt in die Terminalansicht
-
-..\pythonenv\Scripts\Activate.ps1
-
-
-Wechseln Sie im VS-Code über Strg-Shift-P > terminal wechselt in die Terminalansicht. Starten Sie die virtuelle Umgebung in der Power Shell mit: 
-.\myvenv\Scripts\Activate.ps1
-Sie sollten mit einen farbigen (myvenv) …> belohnt werden.
-Sollte die Powershell dies verhindern, ermöglich Set-ExecutionPolicy Unrestricted -Scope Process die Aktivierung der virtuellen Umgebung.
-Es sollte nun am Beginn der Zeile (myvenv) in grün erscheinen und  python –version zeigt die richtige Version
-mysite\Scripts\Deactivate beendet die virtuelle Umgebung.
+2.  `Set-ExecutionPolicy Unrestricted -Scope Process` ermöglicht die aktivierung in der Power-shell (nur einmal nötig)
+3.   `..\pythonenv\Scripts\Activate.ps1` aktiviert die virtuelle Umgebung
+4. (pythonenv)... > `python --version ` sollte 'Python 3.11.4' ausgeben

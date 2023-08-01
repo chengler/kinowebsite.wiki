@@ -13,5 +13,7 @@ Laden sie Visual Studio Code (VS-Code) am besten über den Microsoft Store herun
 3.	[Python extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
 4.	[Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
 5.	[isort](https://marketplace.visualstudio.com/items?itemName=ms-python.isort)
+6.	[mjml](https://marketplace.visualstudio.com/items?itemName=mjmlio.vscode-mjml)
+
 
 Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >display ein. Nun kann Deutsch als Sprache gewählt werden.

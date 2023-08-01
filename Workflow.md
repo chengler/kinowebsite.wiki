@@ -20,7 +20,7 @@ Laden sie Visual Studio Code (VS-Code) am besten über den Microsoft Store herun
 Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >display ein. Nun kann Deutsch als Sprache gewählt werden.
 
 ### nutzen
-
+#### virtuelle Umgebung starten
 1.  `Strg-Shift-P > terminal` wechselt in die Terminalansicht
 2.  `Set-ExecutionPolicy Unrestricted -Scope Process` ermöglicht die aktivierung in der Power-shell (nur einmal nötig)
 3.   `..\pythonenv\Scripts\Activate.ps1` aktiviert die virtuelle Umgebung

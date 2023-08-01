@@ -16,4 +16,4 @@ Es gibt drei Newsletter
     - `https://<myDomain>/newsletter/sende/hinweis/<HINWEIS_KEY aus newsletter.keys>` versendet den auf
     - `https://<myDomain>/newsletter/newsletter_hinweis/`  in der Voransicht zu sehenden Hinweis,
     - `https://<myDomain>/admin/filme/inhaltsseite/` welcher  im admin Backend erstellt wird
-Es fehlt [Issue #17](https://github.com/chengler/kinowebsite/issues/17) Bedienoberfläche und Doku
+Es fehlt [Issue #17](https://github.com/chengler/kinowebsite/issues/17) Bedienoberfläche und besser Doku wäre gut.

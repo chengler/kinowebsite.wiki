@@ -25,3 +25,9 @@ Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >displa
 2.  `Set-ExecutionPolicy Unrestricted -Scope Process` ermöglicht die aktivierung in der Power-shell (nur einmal nötig)
 3.   `..\pythonenv\Scripts\Activate.ps1` aktiviert die virtuelle Umgebung
 4. (pythonenv)... > `python --version ` sollte 'Python 3.11.4' ausgeben
+
+#### Webserver starten
+- `python manage.py runserver` 
+    - In einer lokalen Installation muss in `privat_settings.py` `DEBUG=True` gesetzt sein
+    - der Testserver ist unter [127.0.0.1:8000](http://127.0.0.1:8000/) ereichbar 
+    - sein Backend unter: [127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)

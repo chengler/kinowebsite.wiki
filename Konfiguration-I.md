@@ -1,7 +1,7 @@
 # zur Konfiguration
 Auch wenn eine Kopie einer bereits bestehenden Kinowebsite angestrebt wird, lohnt es sich die folgenden Schritte der Reihe nach abzuarbeiten:#
-- `neue Website`
-- `Kopie einer bestehende Installation`
+1. neue Website
+2. [Kopie einer bestehende Installation](https://github.com/chengler/kinowebsite/wiki)
 
 ## neue Website
 Folgende vier Dateien sind in `.gitignore` aufgeführt und müssen händisch erstellt werden. 

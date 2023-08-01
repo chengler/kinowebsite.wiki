@@ -47,3 +47,6 @@ Folgende Wert werden hier festgelegt:
 
 Ist keine Kopie einer bestehende Website geplant, kann gleich zu Teil III gesprungen werden: 
 [letzte Schritte](https://github.com/chengler/kinowebsite/wiki/Konfiguration-III)
+
+### weiter gehts
+[mit der Konfiguration II](https://github.com/chengler/kinowebsite/wiki/Konfiguration-II)

@@ -30,5 +30,5 @@ Die empfohlene Dateistruktur besteht aus einem Hauptverzeichnis mit zwei Unterve
 3. die Daten befinden sich nun im Verzeichnis `kinowebseite`
 
 ### weiter gehts
-[mit der Konfiguration](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
+[mit der Konfiguration I](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
 

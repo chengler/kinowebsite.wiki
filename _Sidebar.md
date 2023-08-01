@@ -5,6 +5,9 @@
 - [Konfiguration III](https://github.com/chengler/kinowebsite/wiki/Konfiguration-III)
 - [Deployment](https://github.com/chengler/kinowebsite/wiki/Deployment)
 - [Newsletter](https://github.com/chengler/kinowebsite/wiki/Newsletter)
+- [Entwicklungsumgebung](https://github.com/chengler/kinowebsite/wiki/Entwicklungsumgebung)
 - [Workflow](https://github.com/chengler/kinowebsite/wiki/Workflow)
 - [Forken](https://github.com/chengler/kinowebsite/wiki/Forken)
+
+
 

@@ -3,3 +3,15 @@ Der vorgeschlagene Workflow besteht aus drei Schritten
 1. entwickeln: lokale Entwicklungsumgebung (hier VS-Code)
 2. testen: Development Server in gleicher Konfiguration wie die Live-Website
 3. deployen: auf dem Live-Server umsetzen
+
+# lokale Entwicklungsumgebung (hier VS-Code)
+## Win11
+Laden Visual Studio Code (VS-Code) s am besten über den Microsoft Store herunter. Dieser installier das Programm automatisch. Bitte verwechseln Sie Visual Studio Code nicht mit Visual Studio.
+Öffnen Sie VS-Code öffnen und sorgen dafür, dass folgende Extensions installiert sind (Ctrl+Shift+X):
+1.	[German Language Pack for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=MS-CEINTL.vscode-language-pack-de)
+2.	[GitHub Pull Requests and Issues](https://marketplace.visualstudio.com/items?itemName=GitHub.vscode-pull-request-github)
+3.	[Python extension for Visual Studio Code](https://marketplace.visualstudio.com/items?itemName=ms-python.python)
+4.	[Pylance](https://marketplace.visualstudio.com/items?itemName=ms-python.vscode-pylance)
+5.	[isort](https://marketplace.visualstudio.com/items?itemName=ms-python.isort)
+
+Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >display ein. Nun kann Deutsch als Sprache gewählt werden.

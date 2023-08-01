@@ -29,3 +29,6 @@ Die empfohlene Dateistruktur besteht aus einem Hauptverzeichnis mit zwei Unterve
 2. `git clone https://github.com/chengler/kinowebsite.git` ausführen
 3. die Daten befinden sich nun im Verzeichnis `kinowebseite`
 
+### weiter gehts
+[mit der Konfiguration](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
+

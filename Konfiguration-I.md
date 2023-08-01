@@ -20,7 +20,7 @@ Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden ka
 #### newsletter_keys.py
 Hier werden die Schlüssel gespeichert, welche angemeldete Benutzer benötigen um aus dem System heraus Newsletter zu versenden. Mehr dazu unter [Newsletter](https://github.com/chengler/kinowebsite/wiki/Newsletter).
 
-### privat_settings.py
+#### privat_settings.py
 
 Folgende Wert werden hier festgelegt:
 - MAINTENANCE_MODE = <None><True>

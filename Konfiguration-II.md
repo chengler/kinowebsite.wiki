@@ -3,22 +3,13 @@ Auch wenn eine Kopie einer bereits bestehenden Kinowebsite angestrebt wird, lohn
 1. [neue Website](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
 2. Kopie einer bestehende Installation
 
-## neue Website
-Folgende vier Dateien sind in `.gitignore` aufgeführt und müssen händisch erstellt werden. 
-
-### Favicon und Logo
-Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden kann:
-- '..\static\lokal\favicon-default.ico' '..\static\lokal\favicon.ico'
-- ..\static\lokal\logo-default.png  ..\static\lokal\KinoLogo.png
-
-### Konfigurationsdatein:
-- ..\mysite\configure_newsletter_keys.py ..\mysite\newsletter_keys.py
-- ..\mysite\configure_privat_settings.py ..\mysite\privat_settings.py
+## Kopie einer bestehende Installation
+Für einen kompletten Clone der Originalseite werden weitere Dateien benötigt. Dabei hilft das Script `hostsharing/getKino35Stuff.sh'. Es wird in 'mysite/newsletter_keys' konfiguriert. Folgende Dateien/Ordner werden über eine SSH Verbindung von der bestehenden Installation heruntergeladen:
+- `privat_settings.py` <- [Erklärung hier](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
+- `newsletter_keys.py` <- [Erklärung hier](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
+- `db.sqlite3` <- die Datenbank
+- `/static/lokal/` <- Logo und Favicon
+- `/media/CACHE/images/filme/` <- Die Grafiken zur Datenbank (Filmplakate)
 
 
-
-### Kopie einer bestehende Installation
-Für einen kompletten Clone der Originalseite werden folgende Dateine von der Originalseite kopiert:
-   -  für Windows aus `hostsharing/getKino35Stuff.bat`
-   -  für Linux aus `hostsharing/getKino35Stuff.sh`
 In diesem Fall muss die `settings.py` nicht mehr angepast werden.

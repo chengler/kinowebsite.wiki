@@ -20,5 +20,5 @@ Dafür benötigt es eine shell. z.B. die bash unter Linux oder die Power-Shell u
 - `git add .`
 - `git commit`
 - `git push git@github.com:/chengler/kinowebsite`
-- `git pull git@github.com:/chengler/kinowebsite` ausführen
+- `git pull git@github.com:/chengler/kinowebsite` 
 

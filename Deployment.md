@@ -12,4 +12,4 @@ Wechseln Sie in den Ordner `kinoserver/hostsharing`. Dort finden sich Skripte, w
     - Da statischen Dateien werden wie folgt erstellt:
         - `kinowebsite$` `python manage.py collectstatic` 
  - die `passenger_wsgi.py` wird an die richtige Stelle kopiert um vom Webserver ausgeführt zu werden.
--  `~/doms/$DOMAIN/htdocs-ssl/.htaccess` <= Diese Datei sollte existieren und auf die verwendete Subdomain wie  'www'oder  'dev'verweisen
+-  `~/doms/$DOMAIN/htdocs-ssl/.htaccess` <= Diese Datei sollte existieren und auf die verwendete Subdomain wie  'www'oder  'dev' verweisen

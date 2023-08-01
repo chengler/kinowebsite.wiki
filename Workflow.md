@@ -24,7 +24,8 @@ Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >displa
 1.  `Strg-Shift-P > terminal` wechselt in die Terminalansicht
 2.  `Set-ExecutionPolicy Unrestricted -Scope Process` ermöglicht die aktivierung in der Power-shell (nur einmal nötig)
 3.   `..\pythonenv\Scripts\Activate.ps1` aktiviert die virtuelle Umgebung
-4. (pythonenv)... > `python --version ` sollte 'Python 3.11.4' ausgeben
+4.  (pythonenv)... > `python --version ` sollte 'Python 3.11.4' ausgeben
+5. ` git pull` Änderungen herunterladen
 
 #### Webserver starten
 - `python manage.py runserver` 

@@ -1,3 +1,7 @@
+1. [neue Website](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
+2. [Kopie einer bestehende Installation](https://github.com/chengler/kinowebsite/wiki)
+3. letzte Schritte
+
 # letzte Schritte
 ### letzte Schritte der Installation
 in der Shell im `Hauptverzeichnis` werden nun folgende Befehle abgesetzt

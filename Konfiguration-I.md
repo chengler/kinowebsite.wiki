@@ -17,7 +17,7 @@ Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden ka
 - ..\mysite\configure_newsletter_keys.py ..\mysite\newsletter_keys.py
 - ..\mysite\configure_privat_settings.py ..\mysite\privat_settings.py
 
-Soll eine Kopie einer bestehende Installation erstellt werden, reicht es aus, sich mit den Dateien vertraut zu machen. Lediglich in `newsletter_keys.py`wäre dann der Pfad zum aktiven Server `<user>@<host>:<Pfad zur kinowebseite>` angegeben werden, welches von Skripten im Ordner hostsharing genutzt werden kann.
+Soll eine Kopie einer bestehende Installation erstellt werden, reicht es aus, sich mit den Dateien vertraut zu machen. 
 
 #### newsletter_keys.py
 Hier werden die Schlüssel gespeichert, welche angemeldete Benutzer benötigen um aus dem System heraus Newsletter zu versenden. Mehr dazu unter [Newsletter](https://github.com/chengler/kinowebsite/wiki/Newsletter). 

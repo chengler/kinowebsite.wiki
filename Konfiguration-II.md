@@ -1,4 +1,4 @@
-# zur Konfiguration
+# Kopie einer bestehende Installation
 Auch wenn eine Kopie einer bereits bestehenden Kinowebsite angestrebt wird, lohnt es sich die folgenden Schritte der Reihe nach abzuarbeiten:
 1. [neue Website](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
 2. Kopie einer bestehende Installation

@@ -7,7 +7,7 @@ Auch wenn eine Kopie einer bereits bestehenden Kinowebsite angestrebt wird, lohn
 Folgende vier Dateien sind in `.gitignore` aufgeführt und müssen dennoch existieren:
 
 ### Favicon und Logo
-Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden kann:
+Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden kann. Dafür müssen folgende Dateien kopiert oder umbenannt werden.
 - '..\static\lokal\favicon-default.ico' '..\static\lokal\favicon.ico'
 - ..\static\lokal\logo-default.png  ..\static\lokal\KinoLogo.png
 
@@ -15,10 +15,28 @@ Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden ka
 - ..\mysite\configure_newsletter_keys.py ..\mysite\newsletter_keys.py
 - ..\mysite\configure_privat_settings.py ..\mysite\privat_settings.py
 
+#### newsletter_keys.py
+Hier werden die Schlüssel gespeichert, welche angemeldete Benutzer benötigen um aus dem System heraus Newsletter zu versenden. Mehr dazu unter [Newsletter](https://github.com/chengler/kinowebsite/wiki/Newsletter).
 
+### privat_settings.py
 
-### Kopie einer bestehende Installation
-Für einen kompletten Clone der Originalseite werden folgende Dateine von der Originalseite kopiert:
-   -  für Windows aus `hostsharing/getKino35Stuff.bat`
-   -  für Linux aus `hostsharing/getKino35Stuff.sh`
-In diesem Fall muss die `settings.py` nicht mehr angepast werden.
+Folgende Wert werden hier festgelegt:
+- MAINTENANCE_MODE = <None><True>
+    - für updates
+- MAINTENANCE_MODE_IGNORE_ADMIN_SITE = <None><True>
+- DEBUG = <True><False>
+    - <True> `Python liefert alle Dateien aus
+    - <False> statischen Dateien werden über den Webserver (apache|nginx) ausgeben
+        - funktioniert nicht, wenn der integrierte lokale Webserver verwendet wird
+- MESSAGE_LEVEL = <int>
+    - Hier wird festgelegt, welche Meldungen auf der Website dem Anwender angezeigt werden
+- DJANGO_LOG_LEVEL = <string>
+    - DEBUG, INFO, WARNING, ERROR, CRITICAL
+- DJANGO_FORMATTER = <string>
+    - simple oder verbose
+- ALLOWED_HOSTS = <Array>
+- DEFAULT_DOMAIN = <string>
+    - Für die Newsletterfunktion wichtig
+- SECRET_KEY = <string>
+    - einen eigenen setzen
+- EMAIL_* verschiedene Parameter für das versenden der newsletter

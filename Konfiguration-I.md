@@ -4,27 +4,25 @@ Auch wenn eine Kopie einer bereits bestehenden Kinowebsite angestrebt wird, ist 
 2. [Kopie einer bestehende Installation](https://github.com/chengler/kinowebsite/wiki/Konfiguration-II)
 3. [letzte Schritte](https://github.com/chengler/kinowebsite/wiki/Konfiguration-III)
 
-
-## neue Website
 Folgende vier Dateien sind in `.gitignore` aufgeführt und müssen dennoch existieren. Bei dieser Arbeit helfen zwei Skripte 
 - `hostsharing/firstCopy.sh` für Linux
 - `hostsharing/firstCopy.bat` für Windows
 
-### Favicon und Logo
+## Favicon und Logo
 Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden kann. Dafür müssen folgende Dateien kopiert oder umbenannt werden.
 - '..\static\lokal\favicon-default.ico' '..\static\lokal\favicon.ico'
 - ..\static\lokal\logo-default.png  ..\static\lokal\KinoLogo.png
 
-### Konfigurationsdatein:
+## Konfigurationsdatein:
 - ..\mysite\configure_newsletter_keys.py ..\mysite\newsletter_keys.py
 - ..\mysite\configure_privat_settings.py ..\mysite\privat_settings.py
 
 Soll eine Kopie einer bestehende Installation erstellt werden, reicht es aus, sich mit den Dateien vertraut zu machen. 
 
-#### newsletter_keys.py
+### newsletter_keys.py
 Hier werden die Schlüssel gespeichert, welche angemeldete Benutzer benötigen um aus dem System heraus Newsletter zu versenden. Mehr dazu unter [Newsletter](https://github.com/chengler/kinowebsite/wiki/Newsletter). 
 
-#### privat_settings.py
+### privat_settings.py
 
 Folgende Wert werden hier festgelegt:
 - MAINTENANCE_MODE = <None><True>

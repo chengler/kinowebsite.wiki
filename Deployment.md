@@ -10,6 +10,6 @@ Wechseln Sie in den Ordner `kinoserver/hostsharing`. Dort finden sich Skripte, w
 - ~/doms/$DOMAIN/htdocs-ssl/ <= erhält die symbolischen links, damit der Webserver statische Datein ausliefern kann
     - in `privat_settings.py` muss dafür DEBUG=False stehen
     - Da statischen Dateien werden wie folgt erstellt:
-        - `Kinowebsite$` `python manage.py collectstatic` 
+        - `kinowebsite$` `python manage.py collectstatic` 
  - die `passenger_wsgi.py` wird an die richtige Stelle kopiert um vom Webserver ausgeführt zu werden.
 -  ~/doms/$DOMAIN/htdocs-ssl/.htaccess <= Diese Datei sollte existieren und auf die verwendete Subdomain wie  'www'oder  'dev'verweisen

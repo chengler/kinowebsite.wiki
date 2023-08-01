@@ -20,3 +20,15 @@ Laden sie Visual Studio Code (VS-Code) am besten über den Microsoft Store herun
 Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >display ein. Nun kann Deutsch als Sprache gewählt werden.
 
 ### nutzen
+
+1.  `Strg-Shift-P > terminal` wechselt in die Terminalansicht
+
+..\pythonenv\Scripts\Activate.ps1
+
+
+Wechseln Sie im VS-Code über Strg-Shift-P > terminal wechselt in die Terminalansicht. Starten Sie die virtuelle Umgebung in der Power Shell mit: 
+.\myvenv\Scripts\Activate.ps1
+Sie sollten mit einen farbigen (myvenv) …> belohnt werden.
+Sollte die Powershell dies verhindern, ermöglich Set-ExecutionPolicy Unrestricted -Scope Process die Aktivierung der virtuellen Umgebung.
+Es sollte nun am Beginn der Zeile (myvenv) in grün erscheinen und  python –version zeigt die richtige Version
+mysite\Scripts\Deactivate beendet die virtuelle Umgebung.

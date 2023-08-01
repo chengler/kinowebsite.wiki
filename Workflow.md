@@ -4,7 +4,7 @@ Der vorgeschlagene Workflow besteht aus drei Schritten
 2. testen: Development Server in gleicher Konfiguration wie die Live-Website
 3. deployen: auf dem Live-Server umsetzen
 
-# lokale Entwicklungsumgebung (hier VS-Code)
+# 1. lokale Entwicklungsumgebung (hier VS-Code)
 ## Win11
 ### installieren
 Laden sie Visual Studio Code (VS-Code) am besten über den Microsoft Store herunter. Dieser installiert das Programm automatisch. Bitte verwechseln Sie Visual Studio Code nicht mit Visual Studio.
@@ -32,3 +32,9 @@ Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >displa
     - in `privat_settings.py` `DEBUG=True` gesetzt sein
     - der Testserver ist unter [127.0.0.1:8000](http://127.0.0.1:8000/) ereichbar 
     - sein Backend unter: [127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
+
+#### Branch öffnen
+- git checke aktuellen branch main
+- gehe zu branch xy
+- code
+- git pull

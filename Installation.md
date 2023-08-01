@@ -21,3 +21,22 @@ Die empfohlene Dateistruktur besteht aus einem Hauptverzeichnis mit zwei Unterve
     - Im `Hauptverzeichnis` installiert `virtualenv -p python ./pythonenv`die virtuelle Umgebung
 2. Aktivierung
     - Aus dem `Hauptverzeichnis`aktiviert `source ./pythonenv/bin/activate` die virtuelle Umgebung
+
+## Die `kinowebseite` mit dem Code aus Github erstellen
+HINWEIS: Der Code ist nicht vollständig. Mehr Infos unter dem [Issue #16](https://github.com/chengler/kinowebsite/issues/16)
+- Es fehlen 
+    - die Datenbank # Diese würde z.B. die Newsletterabonenten enthalten
+    - das Logo und das Favicon des jeweiligen Kinos # Sind je Kino individuell zu lösen
+    - die Filmdatenbank
+    - `.gitignore` zeigt dies recht genau
+
+### Clonen unter win 11 oder debian linux
+1. Ins `Hauptverzeichnis` wechseln
+2. `git clone https://github.com/chengler/kinowebsite.git` ausführen
+3. die Daten befinden sich nun im Verzeichnis `kinowebseite`
+
+### komplettes clonen
+Für einen kompletten Clone der Originalseite werden folgende Dateine von der Originalseite kopiert:
+   -  für Windows aus `hostsharing/getKino35Stuff.bat`
+   -  für Linux aus `hostsharing/getKino35Stuff.sh`
+In diesem Fall muss die `settings.py` nicht mehr angepast werden.

@@ -1,1 +1,1 @@
-sidebarr
+[Home](https://github.com/chengler/kinowebsite/wiki)

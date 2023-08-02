@@ -4,6 +4,7 @@
 2. testen: Development Server in gleicher Konfiguration wie die Live-Website
 3. deployen: auf dem Live-Server umsetzen
 
+https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging
 
 ## zu 1) lokale Ebene
 Branch öffnen

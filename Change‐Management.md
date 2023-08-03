@@ -54,5 +54,6 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
     - `git merge bug/#53`
     - `git branch -d bug/#53`
     - `git push`
+    - Bug schließen [Issue #18](https://github.com/chengler/kinowebsite/issues/18)
 
 Hintergrundinfo: https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging

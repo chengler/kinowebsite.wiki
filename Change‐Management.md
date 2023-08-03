@@ -30,7 +30,8 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
  - `git add .`  
  - `git commit` 
 - gut genug zum testen?
-  - `git push`
+  -  `git push --set-upstream origin bug/#53`
+  - `git push` (beim zweiten mal
 - am Ende immer zurück zum main 
   - `git checkout master`
 

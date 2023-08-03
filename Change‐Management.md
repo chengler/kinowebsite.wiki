@@ -4,6 +4,7 @@
 2. testen: Development Server in gleicher Konfiguration wie die Live-Website
 3. zurück zu 1 oder deployen: auf dem Live-Server umsetzen
 
+
 ## Namenskonvention GitHub Branch `<Abkürzung>/#<int Issue>`
 
 - Abkürzungen
@@ -21,35 +22,33 @@ Jede Code-Änderung benötigt einen Issue. Gibt es kein, ist einer zu erstellen.
   - `git branch bug/#53`
 Ein kurzer Kommentar beim Issue #18 wäre schön.
 
-## lokale Entwicklungsumgebung 
+## entwickeln (lokal)
 - Arbeiten am branch
- - `git pull` <- Repository aktualisieren
- - `git checkout bug/#53`<- auf Branch wechseln
+ - `git pull` 
+ - `git checkout bug/#53`
+
  - coden
- - `git add .`  <- Zum Stash hinzufügen
- - `git commit` <- Kommentar ist wichtig
-- so geht's zurück zum main (oder einem anderen branch)
-  - `git checkout master`
+ - `git add .`  
+ - `git commit` 
 - gut genug zum testen?
   - `git push`
+- am Ende immer zurück zum main 
+  - `git checkout master`
+ - `git pull` 
 
-Branch öffnen
-- git checke aktuellen branch main
-- gehe zu branch xy
-- code
-- git pull
+## testen (dev Server)
+- `git pull` <- Repository aktualisieren
+ - `git checkout bug/#53`<- auf Branch wechseln
+- `git pull` <- Branch aktualisieren
 
-
-## zu 2) dev Server
-Branch öffnen
-- git checke aktuellen branch main
-- gehe zu branch xy
-- - git pull
-- testen
+- Test
+  - `git push`
 - wenn nein, 
     - zurück zu 1
 - wenn ja
    - zurück in main spielen
+- so geht's zurück zum main (oder einem anderen branch)
+  - `git checkout master`
 
 ## zu 1) lokale Ebene
 Branch mein öffnen
@@ -59,4 +58,4 @@ testen
 ## zu 3
 git pull
 
-Hintergrundinfo: https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging
+

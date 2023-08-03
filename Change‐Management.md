@@ -23,6 +23,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 
 ## entwickeln (lokal)
 - Arbeiten am branch
+-  `git status`
  - `git pull` 
  - `git checkout bug/#53`
 - (`git pull`)
@@ -36,6 +37,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
   - `git checkout main`
 
 ## testen (dev Server)
+-  `git status`
 - `git pull` <- Repository aktualisieren
  - `git checkout bug/#53`<- auf Branch wechseln
 - `git pull`

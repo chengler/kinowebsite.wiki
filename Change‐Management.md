@@ -2,8 +2,7 @@
 
 1. entwickeln: in der lokale Entwicklungsumgebung (hier VS-Code)
 2. testen: Development Server in gleicher Konfiguration wie die Live-Website
-3. zurück zu 1 oder deployen: auf dem Live-Server umsetzen
-
+3. deployen: auf dem Live-Server umsetzen
 
 ## Namenskonvention GitHub Branch `<Abkürzung>/#<int Issue>`
 
@@ -26,7 +25,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - Arbeiten am branch
  - `git pull` 
  - `git checkout bug/#53`
-
+- (`git pull`)
  - coden
  - `git add .`  
  - `git commit` 
@@ -34,28 +33,25 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
   - `git push`
 - am Ende immer zurück zum main 
   - `git checkout master`
- - `git pull` 
 
 ## testen (dev Server)
 - `git pull` <- Repository aktualisieren
  - `git checkout bug/#53`<- auf Branch wechseln
-- `git pull` <- Branch aktualisieren
+- `git pull`
+- testen
+- `git checkout master`
+- wenn nein, zurück zur Entwicklungsumgebung
 
-- Test
-  - `git push`
-- wenn nein, 
-    - zurück zu 1
-- wenn ja
-   - zurück in main spielen
-- so geht's zurück zum main (oder einem anderen branch)
-  - `git checkout master`
+## deployen
+- Datenbank sichern
+- `git pull` <- sollte nichts passieren!
+- `git checkout bug/#53`
+- `git pull`
+- testen
+- `git checkout master`
+- wenn nein, zurück zum entwickeln
+ - wenn ja
+   - `git merge bug/#53`
+   - `git push`
 
-## zu 1) lokale Ebene
-Branch mein öffnen
-git pull
-testen
-
-## zu 3
-git pull
-
-
+Hintergrundinfo: https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging

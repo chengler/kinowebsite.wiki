@@ -33,14 +33,14 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
   -  `git push --set-upstream origin bug/#53`
   - `git push` (beim zweiten mal
 - am Ende immer zurück zum main 
-  - `git checkout master`
+  - `git checkout main`
 
 ## testen (dev Server)
 - `git pull` <- Repository aktualisieren
  - `git checkout bug/#53`<- auf Branch wechseln
 - `git pull`
 - testen
-- `git checkout master`
+- `git checkout main`
 - wenn nein, zurück zur Entwicklungsumgebung
 
 ## deployen
@@ -49,7 +49,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - `git checkout bug/#53`
 - `git pull`
 - testen
-- `git checkout master`
+- `git checkout main`
 - wenn nein, zurück zum entwickeln
  - wenn ja
     - `git merge bug/#53`

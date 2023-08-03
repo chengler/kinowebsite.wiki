@@ -4,9 +4,35 @@
 2. testen: Development Server in gleicher Konfiguration wie die Live-Website
 3. zurück zu 1 oder deployen: auf dem Live-Server umsetzen
 
-https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging
+## Namenskonvention GitHub Branch `<Abkürzung>/#<int Issue>`
 
-## zu 1) lokale Ebene
+- Abkürzungen
+ - `wip       `Works in progress; stuff I know won't be finished soon
+ - `feat      `Feature I'm adding or expanding
+ - `bug       `Bug fix or experiment
+ - `junk      `Throwaway branch created to experiment
+
+Jede Code-Änderung benötigt einen Issue. Gibt es kein, ist einer zu erstellen.
+
+### Beispiel am [Issue #18](https://github.com/chengler/kinowebsite/issues/18) 
+- finden
+  - `git branch --list "*/#53"`
+- gibt es noch keinen: erstellen
+  - `git branch bug/#53`
+Ein kurzer Kommentar beim Issue #18 wäre schön.
+
+## lokale Entwicklungsumgebung 
+- Arbeiten am branch
+ - `git pull` <- Repository aktualisieren
+ - `git checkout bug/#53`<- auf Branch wechseln
+ - coden
+ - `git add .`  <- Zum Stash hinzufügen
+ - `git commit` <- Kommentar ist wichtig
+- so geht's zurück zum main (oder einem anderen branch)
+  - `git checkout master`
+- gut genug zum testen?
+  - `git push`
+
 Branch öffnen
 - git checke aktuellen branch main
 - gehe zu branch xy
@@ -32,3 +58,5 @@ testen
 
 ## zu 3
 git pull
+
+Hintergrundinfo: https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging

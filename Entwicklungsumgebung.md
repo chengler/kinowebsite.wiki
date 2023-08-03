@@ -27,4 +27,14 @@ Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >displa
     - der Testserver ist unter [127.0.0.1:8000](http://127.0.0.1:8000/) ereichbar 
     - sein Backend unter: [127.0.0.1:8000/admin](http://127.0.0.1:8000/admin)
 
+#### Webserver mit ssl starten
+1. Zertifikate erstellen [https://timonweb.com/django/https-django-development-server-ssl-certificate/](https://timonweb.com/django/https-django-development-server-ssl-certificate/)
+1. Verzeichniss `kinowebsite/cert` erstellen
+2. Dort die Zertifikat installieren
+3. sicherstellen, das virtuelle Umgebung aktiv ist
+4. `pip install django-extensions Werkzeug`
+5. `pip install pyOpenSSL`
+6. `python manage.py runserver_plus --cert-file cert.pem --key-file key.pem`
+
+
 

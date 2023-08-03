@@ -2,7 +2,7 @@
 
 1. entwickeln: in der lokale Entwicklungsumgebung (hier VS-Code)
 2. testen: Development Server in gleicher Konfiguration wie die Live-Website
-3. deployen: auf dem Live-Server umsetzen
+3. zurück zu 1 oder deployen: auf dem Live-Server umsetzen
 
 https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging
 

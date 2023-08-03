@@ -35,6 +35,7 @@ Anschließend öffnen sie mit Ctrl+Shift+P die Commando-Zeile und tippen >displa
 4. `pip install django-extensions Werkzeug`
 5. `pip install pyOpenSSL`
 6. `python manage.py runserver_plus --cert-file cert.pem --key-file key.pem`
+Je nach Browser wird dem Zertifikat nicht getraut. Da an dieser Stelle der SSL fähige Server sehr selten gebraucht werden dürfte, sollte dies dennoch reichen.
 
 
 

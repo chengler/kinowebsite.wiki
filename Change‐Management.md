@@ -46,6 +46,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - wenn nein, zurück zur Entwicklungsumgebung
 
 ## deployen
+-  `git status`
 - Datenbank sichern
 - `git pull` <- sollte nichts passieren!
 - `git checkout bug/#53`

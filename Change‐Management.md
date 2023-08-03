@@ -51,7 +51,8 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - `git checkout master`
 - wenn nein, zurück zum entwickeln
  - wenn ja
-   - `git merge bug/#53`
-   - `git push`
+    - `git merge bug/#53`
+    - `git branch -d bug/#53`
+    - `git push`
 
 Hintergrundinfo: https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging

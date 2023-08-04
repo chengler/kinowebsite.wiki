@@ -4,7 +4,7 @@ Das [Django Polls Tutorial](https://docs.djangoproject.com/en/4.2/intro/tutorial
 befindet sich noch immer in den Quellen und könnte benutzt werden, um etwa zeitversetzte Online-Abstimmungen durchzuführen. Unser Kino bevorzugt die händische Abstimmung, welches im 'Ranking System' innerhalb der 'Vorauswahl' abgebildet wird.
 
 Das [Django Girls Tutorial](https://tutorial.djangogirls.org/en/)
-Diese ist sehr gut gemacht und wesentlich umfangreicher. Dieses wurde durchgearbeitet und dann Schritt für Schritt zum jetzt bestehenden System ausgebaut.
+Diese ist sehr gut gemacht und wesentlich umfangreicher. Dieses wurde durchgearbeitet und dann Schritt für Schritt zum jetzt bestehenden System ausgebaut. Die Kommentierfunktion ist noch enthalten, wird aber nicht genutzt. Es wird bevorzugt live diskutiert.
 
 ## Klassendiagramm
 Das Klassendiagramm `classdiagramm.png` befindet sich in den Quellen und enthüllt die Einfachheit des Programms.

@@ -25,7 +25,9 @@ Dort befindet sich auch das .graphml und kann z.B. mit [yEd](https://www.yworks.
     - models in models.py `blau/blau` Klassen oder `grau/orange` Funktionen
     - view in view.py `blau/orange` verbindet models mit templates
     - template in .html `grün` wird vom view aufgerufen und kann über die url's auch views aufrufen
+    - Formulardaten in forms.py regeln, welche Daten in den View zurückkommen
     - urls in urls.py `gelb` oder nicht abgebildet kommen von außen und rufen Funktionen auf
+   
 
 Die folgende Erklärung geht von der Reihenfolge am linken Grafikrand von oben nach unten und dann nach rechts. Nicht immer ist alles zu 100% stringent.
 

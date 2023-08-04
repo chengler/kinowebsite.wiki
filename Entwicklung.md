@@ -7,7 +7,7 @@ Das [Django Girls Tutorial](https://tutorial.djangogirls.org/en/)
 Diese ist sehr gut gemacht und wesentlich umfangreicher. Dieses wurde durchgearbeitet und dann Schritt für Schritt zum jetzt bestehenden System ausgebaut.
 
 ## Klassendiagramm
-
+Das Klassendiagramm `classdiagramm.png` befindet sich in den Quellen und enthüllt die Einfachheit des Programms.
 ![Klassendiagramm](https://github.com/chengler/kinowebsite/blob/main/classdiagramm.png)
 
 

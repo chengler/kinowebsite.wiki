@@ -35,6 +35,7 @@ In der Programmplanung werden die Filme mit den Veranstaltungsterminen zusammeng
 Im Spielplan muss der Film zwei Anforderungen (Flags) erfüllen, um auf der Website für alle Welt angezeigt zu werden.
 - Bestätigt: Wenn die Filmrechte vom Verleih bestätigt sind, wird dieses Flag gesetzt.
 - zu bearbeiten/bearbeitet: Wenn der Film fertig bearbeitet ist, (Plakat, Trailer etc.) wird dieses Flag gesetzt
+
 Sind beide Flags gesetzt werd der Film sofort veröffentlicht und gegen löschen und verschieben geschützt. Der Film steht damit im Programm. 
 **eine Löschung/Verschiebung ist nur im Adminbackend für Benutzer mit der Adminrolle möglich**
 ### Chronik

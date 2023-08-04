@@ -19,13 +19,15 @@ Im Veranstaltungsmanagement werden Filme sortiert nach Zeit und einer weiteren K
 ## Übersichtsdiagramm
 Das Übersichtsdiagramm [ablaufdiagramm.png](https://github.com/chengler/kinowebsite/blob/main/ablaufdiagramm.png) befindet sich in den Quellen und zeigt viele Informationen in einem Diagramm.
 Dort befindet sich auch das .graphml und kann z.B. mit [yEd](https://www.yworks.com/products/yed) bearbeitet werden. 
-![Ablaufdiagramm](https://github.com/chengler/kinowebsite/blob/main/ablaufdiagramm.png). Die folgende Erklärung geht von der Reihenfolge am linken Grafikrand von oben nach unten und dann nach rechts. Nicht immer alles zu 100% stringend.
+![Ablaufdiagramm](https://github.com/chengler/kinowebsite/blob/main/ablaufdiagramm.png)
+
 - Django Struktur
-    - models ind models.py `blau/blau` Klassen oder `grau/orange` Funktionen
-    - view in view.py `blau/orange` verbindet model mit template
+    - models in models.py `blau/blau` Klassen oder `grau/orange` Funktionen
+    - view in view.py `blau/orange` verbindet models mit templates
     - template in .html `grün` wird vom view aufgerufen und kann über die url's auch views aufrufen
     - urls in urls.py `gelb` oder nicht abgebildet kommen von außen und rufen Funktionen auf
 
+Die folgende Erklärung geht von der Reihenfolge am linken Grafikrand von oben nach unten und dann nach rechts. Nicht immer ist alles zu 100% stringent.
 
 - `grün `sind .html Templates. 
     - Schwarzer Pfeil: Eine Funktion ruft in 'view' ein Template auf und übergibt ihm Informationen

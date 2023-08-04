@@ -17,8 +17,8 @@ Der [Workflow](https://github.com/chengler/kinowebsite/wiki/Workflow) dient dazu
 Im Veranstaltungsmanagement werden Filme sortiert nach Zeit und einer weiteren Kategorie auf der Website dargestellt.
 
 ## Übersichtsdiagramm
-Das Übersichtsdiagramm [ablaufdiagramm.png](https://github.com/chengler/kinowebsite/blob/main/ablaufdiagramm.png)`. befindet sich in den Quellen und zeigt viele Informationen in einem Diagramm.
-Dort befindet sich auch das `.graphml ` und kann z.B. mit [yEd](https://www.yworks.com/products/yed)bearbeitet werden. 
+Das Übersichtsdiagramm [ablaufdiagramm.png](https://github.com/chengler/kinowebsite/blob/main/ablaufdiagramm.png) befindet sich in den Quellen und zeigt viele Informationen in einem Diagramm.
+Dort befindet sich auch das .graphml und kann z.B. mit [yEd](https://www.yworks.com/products/yed)bearbeitet werden. 
 ![Ablaufdiagramm](https://github.com/chengler/kinowebsite/blob/main/ablaufdiagramm.png)
 
 

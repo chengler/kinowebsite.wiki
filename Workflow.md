@@ -36,11 +36,15 @@ Im Spielplan muss der Film zwei Anforderungen (Flags) erfüllen, um auf der Webs
 - Bestätigt: Wenn die Filmrechte vom Verleih bestätigt sind, wird dieses Flag gesetzt.
 - zu bearbeiten/bearbeitet: Wenn der Film fertig bearbeitet ist, (Plakat, Trailer etc.) wird dieses Flag gesetzt
 
-Sind beide Flags gesetzt werd der Film sofort veröffentlicht und gegen löschen und verschieben geschützt. Der Film steht damit im Programm. 
-**eine Löschung/Verschiebung ist nur im Adminbackend für Benutzer mit der Adminrolle möglich**
+Sind beide Flags gesetzt, wird der Film sofort veröffentlicht und gegen löschen und verschieben geschützt. Der Film steht damit im Programm. 
+
+**eine Löschung ist nur im Adminbackend für Benutzer mit der Adminrolle möglich**
+
 ### Chronik
-Wurde der film gezeigt, landet er automatisch in der Chronik
-### Das Archiv zu guter lezt ist die Ablage für Filme, welche es vermutlich nie ins Programm schaffen werden. ABer vielleicht doch. O
+Wurde der Film gezeigt, landet er automatisch in der Chronik
+
+### Das Archiv
+ist eine Ablage für Filme, welche es vermutlich nie ins Programm schaffen werden - aber vielleicht doch.
 
 
 

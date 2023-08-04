@@ -15,20 +15,20 @@ Ein Film hat innerhalb der Website immer einen der folgenden Zustände, welchen 
 
 Verfolgen wir hier nun einen Film:
 
-### 1. Film neu
+### Film neu
 Jeder Film wird zuerst hier angelegt. Es gibt nur das Feld
 - Name
 - Interner Kommentar
 
-Nach dem Anlegen rutscht der Film automatisch in 
-### 2. Filme Sichten
+Nach dem Anlegen rutscht der Film automatisch in
+### Filme Sichten
 Dort macht es Sinn, weiter Informationen zu ergänzen. Vor  allem
 - Trailer
 - Plakat
-Dort erfährt der Film seine Einordnung. Es gibt ein Ranking-System und der Status des Films kann geändert werden. Dieser Film rutscht nun in die 
-### 3. Vorauswahl
-Ziel ist es, die möglichen Filme für das nächste Programm zu sammeln. Die ausgewählten wandern nach:
-### 4. Programmplanung
+Der Film erfährt seine Einordnung. Es gibt ein Ranking-System und der 'Zustand' des Films kann geändert werden. Der nächste 'Zuständ' wäre die 
+### Vorauswahl
+Ziel ist es, die möglichen Filme für das nächste Programm zu sammeln. Die ausgewählten wandern in die
+### Programmplanung
 In der Programmplanung werden die Filme mit den Veranstaltungsterminen zusammengefügt. Wird dort ein Film unter einem Termin gespeichert, landet er im
 ### Spielplan
 Im Spielplan muss der Film zwei Anforderungen (Flags) erfüllen, um auf der Website für alle Welt angezeigt zu werden.

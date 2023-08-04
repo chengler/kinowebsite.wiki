@@ -1,5 +1,5 @@
 # Installation
-- [Installation](https://github.com/chengler/kinowebsite/wiki/Installation)
+- [Python](https://github.com/chengler/kinowebsite/wiki/Python)
 - [Konfiguration I](https://github.com/chengler/kinowebsite/wiki/Konfiguration-I)
 - [Konfiguration II](https://github.com/chengler/kinowebsite/wiki/Konfiguration-II)
 - [Konfiguration III](https://github.com/chengler/kinowebsite/wiki/Konfiguration-III)

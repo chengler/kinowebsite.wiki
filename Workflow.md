@@ -1,7 +1,7 @@
-# Übersicht
-## Zustände eines Filmes 
+# Zustände eines Filmes 
 
 Die folgenden Informationen sind nur angemeldeten Benutzern zugänglich.
+## 
 
 Ein Film hat innerhalb der Website immer einen der folgenden Zustände, welchen ein Workflow zugrunde. 
 

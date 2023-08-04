@@ -25,7 +25,8 @@ Nach dem Anlegen rutscht der Film automatisch in
 Dort macht es Sinn, weiter Informationen zu ergänzen. Vor  allem
 - Trailer
 - Plakat
-Der Film erfährt seine Einordnung. Es gibt ein Ranking-System und der 'Zustand' des Films kann geändert werden. Der nächste 'Zuständ' wäre die 
+
+Der Film erfährt seine Einordnung. Es gibt ein Ranking-System und der 'Zustand' des Films kann geändert werden. Der nächste 'Zustand' wäre die 
 ### Vorauswahl
 Ziel ist es, die möglichen Filme für das nächste Programm zu sammeln. Die ausgewählten wandern in die
 ### Programmplanung

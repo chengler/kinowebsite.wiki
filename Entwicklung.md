@@ -38,8 +38,10 @@ Die folgende Erklärung geht von der Reihenfolge am linken Grafikrand von oben n
 - `blau/orange` sind Funktionen im view
     - schwarzer Pfeil auf `blau/blau`: Funktion bedient sich dieser Klasse 
     - doppelter Pfeil: Funktion ruft Funktion auf und lässt den [Workflow](https://github.com/chengler/kinowebsite/wiki/Workflow) erkennen
-    - schwarzer Pfeil auf blau: ruft eine Funktion im model auf <Klasse.Funktionsname>
+    - schwarzer Pfeil auf `blau`: ruft eine Funktion im model auf <Klasse.Funktionsname>
 - `grau/orange`: Helferfunktionen
+
+[Issue 21](https://github.com/chengler/kinowebsite/issues/21) Die Funktion des Sondernewsletter ist noch nicht in der Grafik abgebildet. 
 
 
 

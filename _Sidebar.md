@@ -12,7 +12,7 @@
 - Anwendung
     - [Workflow](https://github.com/chengler/kinowebsite/wiki/Workflow)
 - Entwicklung
-    - [Entwicklung](https://github.com/chengler/kinowebsite/wiki/Entwicklung)
+    - [Übersicht](https://github.com/chengler/kinowebsite/wiki/Übersicht)
 
 
 

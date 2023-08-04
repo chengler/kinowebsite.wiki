@@ -7,7 +7,7 @@ Das [Django Girls Tutorial](https://tutorial.djangogirls.org/en/)
 Diese ist sehr gut gemacht und wesentlich umfangreicher. Dieses wurde durchgearbeitet und dann Schritt für Schritt zum jetzt bestehenden System ausgebaut. Die Kommentierfunktion ist noch enthalten, wird aber nicht genutzt. Es wird bevorzugt live diskutiert.
 
 ## Klassendiagramm
-Das Klassendiagramm `classdiagramm.png` befindet sich in den Quellen und enthüllt die Einfachheit des Programms.
+Das Klassendiagramm [classdiagramm.png](https://github.com/chengler/kinowebsite/blob/main/classdiagramm.png) befindet sich in den Quellen und enthüllt die Einfachheit des Programms.
 ![Klassendiagramm](https://github.com/chengler/kinowebsite/blob/main/classdiagramm.png)
 Es gibt zwei Klassen, welche unabhängig voneinander existieren könne und logisch klar getrennt sind.
 - Film
@@ -17,7 +17,8 @@ Der [Workflow](https://github.com/chengler/kinowebsite/wiki/Workflow) dient dazu
 Im Veranstaltungsmanagement werden Filme sortiert nach Zeit und einer weiteren Kategorie auf der Website dargestellt.
 
 ## Übersichtsdiagramm
-Das Übersichtsdiagramm`ablaufdiagramm.png` befindet sich in den Quellen und zeigt viele Informationen in einem Diagramm.
+Das Übersichtsdiagramm [ablaufdiagramm.png](https://github.com/chengler/kinowebsite/blob/main/ablaufdiagramm.png)`. befindet sich in den Quellen und zeigt viele Informationen in einem Diagramm.
+Dort befindet sich auch das `.graphml ` und kann z.B. mit [yEd](https://www.yworks.com/products/yed)bearbeitet werden. 
 ![Ablaufdiagramm](https://github.com/chengler/kinowebsite/blob/main/ablaufdiagramm.png)
 
 

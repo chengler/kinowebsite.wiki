@@ -3,7 +3,7 @@
 Die folgenden Informationen sind nur angemeldeten Benutzern zugänglich.
 ## Der Weg eines Films
 
-Ein Film hat innerhalb der Website immer einen der folgenden Zustände, welchen ein Workflow zugrunde. 
+Ein Film hat innerhalb der Website immer einen der folgenden Zustände, welchen ein Workflow zugrunde liegt. 
 
 1. Film neu
 2. Film sichten

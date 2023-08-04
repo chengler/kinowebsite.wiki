@@ -1,7 +1,7 @@
 Das Programm entstand nach dem Durcharbeiten und Anpassen von zwei Tutorials. Anfänger, welches die Kinowebsite für sich nutzen wollen, sollten diese durcharbeiten:
 
 Das [Django Polls Tutorial](https://docs.djangoproject.com/en/4.2/intro/tutorial01/)
-Dieses befindet sich immer noch in den Quellen und könnte benutzt werden, um etwa zeitversetzte Online-Abstimmungen durchzuführen. Unser Kino bevorzugt die händische Abstimmung, welches im Ranking System innerhalb der Vorauswahl abgebildet wird.
+befindet sich noch immer in den Quellen und könnte benutzt werden, um etwa zeitversetzte Online-Abstimmungen durchzuführen. Unser Kino bevorzugt die händische Abstimmung, welches im 'Ranking System' innerhalb der 'Vorauswahl' abgebildet wird.
 
 Das [Django Girls Tutorial](https://tutorial.djangogirls.org/en/)
 Diese ist sehr gut gemacht und wesentlich umfangreicher. Dieses wurde durchgearbeitet und dann Schritt für Schritt zum jetzt bestehenden System ausgebaut.

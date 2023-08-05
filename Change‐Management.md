@@ -4,6 +4,12 @@
 2. testen: Development Server in gleicher Konfiguration wie die Live-Website
 3. deployen: auf dem Live-Server umsetzen
 
+Werden die Klassen in models.py erweitert ist auch ein Datenbankupdate nötig.
+
+1. backup der db.sqlite3
+2. python manage.py makemigrations filme
+3. python manage.py migrate
+
 ## Namenskonvention GitHub Branch `<Abkürzung>/#<int Issue>`
 
 - Abkürzungen

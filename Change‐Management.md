@@ -32,13 +32,14 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 -  `git status`
  - `git pull` 
  - `git checkout bug/#18`
+ - git pull --set-upstream origin feat/#18
 - (`git pull`)
  - coden
  - `git add .`  
  - `git commit` 
 - gut genug zum testen?
   -  `git push --set-upstream origin bug/#18`
-  - `git push` (beim zweiten mal
+  - (`git push`)
 - am Ende immer zurück zum main 
   - `git checkout main`
 

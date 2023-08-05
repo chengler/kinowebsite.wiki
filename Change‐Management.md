@@ -22,22 +22,22 @@ Jede Code-Änderung benötigt einen Issue. Gibt es kein, ist einer zu erstellen.
 
 ### Beispiel am [Issue #18](https://github.com/chengler/kinowebsite/issues/18) 
 - finden
-  - `git branch --list "*/#53"`
+  - `git branch --list "*/#`53"
 - gibt es noch keinen: erstellen
-  - `git branch bug/#53`
-Ein kurzer Kommentar beim Issue #18 wäre schön.
+  - `git branch `bug/#53
+Ein kurzer Kommentar beim Issue #xy wäre schön.
 
 ## entwickeln (lokal)
 - Arbeiten am branch
 -  `git status`
  - `git pull` 
- - `git checkout bug/#53`
+ - `git checkout `bug/#53
 - (`git pull`)
  - coden
  - `git add .`  
  - `git commit` 
 - gut genug zum testen?
-  -  `git push --set-upstream origin bug/#53`
+  -  `git push --set-upstream origin `bug/#53
   - `git push` (beim zweiten mal
 - am Ende immer zurück zum main 
   - `git checkout main`
@@ -45,7 +45,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 ## testen (dev Server)
 -  `git status`
 - `git pull` <- Repository aktualisieren
- - `git checkout bug/#53`<- auf Branch wechseln
+ - `git checkout bug/`#53<- auf Branch wechseln
 - `git pull`
 - testen
 - `git checkout main`
@@ -55,14 +55,14 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 -  `git status`
 - Datenbank sichern
 - `git pull` <- sollte nichts passieren!
-- `git checkout bug/#53`
+- `git checkout `bug/#53
 - `git pull`
 - testen
 - `git checkout main`
 - wenn nein, zurück zum entwickeln
  - wenn ja
-    - `git merge bug/#53`
-    - `git branch -d bug/#53`
+    - `git merge `bug/#53
+    - `git branch -d `bug/#53
     - `git push`
     - Bug schließen [Issue #18](https://github.com/chengler/kinowebsite/issues/18)
 

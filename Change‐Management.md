@@ -32,7 +32,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 -  `git status`
  - `git pull` 
  - `git checkout bug/#18`
- - git pull --set-upstream origin feat/#18
+ - `git pull --set-upstream origin feat/#18`
 - (`git pull`)
  - coden
  - `git add .`  

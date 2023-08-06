@@ -57,7 +57,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - Datenbank sichern
 - `git pull` <- sollte nichts passieren!
 - `git checkout bug/#18`
- - `git pull --set-upstream origin feat/#18`
+ - `git pull origin bug/#18`
 - testen
 - `git checkout main`
 - wenn nein, zurück zum entwickeln

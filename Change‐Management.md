@@ -69,5 +69,6 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
     - `git branch -d bug/#18`
     - `git push git@github.com:/chengler/kinowebsite`
     - Bug schließen [Issue #18](https://github.com/chengler/kinowebsite/issues/18)
+   - `git pull` in lokal und dev
 
 Hintergrundinfo: https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging

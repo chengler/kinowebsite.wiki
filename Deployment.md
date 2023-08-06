@@ -14,4 +14,6 @@ Wechseln Sie in den Ordner `kinoserver/hostsharing`. Dort finden sich Skripte, w
  - die `passenger_wsgi.py` wird an die richtige Stelle kopiert um vom Webserver ausgeführt zu werden.
 -  `~/doms/$DOMAIN/htdocs-ssl/.htaccess` <= Diese Datei sollte existieren und auf die verwendete Subdomain wie  'www'oder  'dev' verweisen
 ### weiter gehts
-[mit dem Forken](https://github.com/chengler/kinowebsite/wiki/Forken)
+Neues von Django, aber vor allem Sicherheitshinweise gibt es auf
+[Django News](https://django-news.com/)
+Wäre es nun an der zeit, immer auf dem laufenden zu bleiben?

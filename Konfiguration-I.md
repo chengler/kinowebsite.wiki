@@ -17,7 +17,8 @@ Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden ka
 -`robots.txt` verweist auf
   - `media/sitemap_index.xml` verweist auf
     - `media/sitemap.xml`
-Diese muss an die richtige URL angepasst werden.
+Diese muss an die richtige URL angepasst werden. Mehr unter [Isssue #28](https://github.com/chengler/kinowebsite/issues/28)
+
 
 ## Konfigurationsdatein:
 - ..\mysite\configure_newsletter_keys.py ..\mysite\newsletter_keys.py

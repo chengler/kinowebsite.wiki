@@ -47,7 +47,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 -  `git status`
 - `git pull` <- Repository aktualisieren
  - `git checkout bug/#18`<- auf Branch wechseln
- - `git pull --set-upstream origin feat/#18`
+ - `git pull origin bug/#18`
 - testen
 - `git checkout main`
 - wenn nein, zurück zur Entwicklungsumgebung

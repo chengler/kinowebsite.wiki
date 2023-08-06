@@ -67,7 +67,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
  - wenn ja
     - `git merge bug/#18`
     - `git branch -d bug/#18`
-    - `git push`
+    - `git push git@github.com:/chengler/kinowebsite`
     - Bug schließen [Issue #18](https://github.com/chengler/kinowebsite/issues/18)
 
 Hintergrundinfo: https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging

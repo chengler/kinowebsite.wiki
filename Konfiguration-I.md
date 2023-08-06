@@ -13,6 +13,12 @@ Es gibt default Favicons und auch ein defauldt-Logo, welches verwendet werden ka
 - '..\static\lokal\favicon-default.ico' '..\static\lokal\favicon.ico'
 - ..\static\lokal\logo-default.png  ..\static\lokal\KinoLogo.png
 
+## robots.txt
+-`robots.txt` verweist auf
+  - `media/sitemap_index.xml` verweist auf
+    - `media/sitemap.xml`
+Diese muss an die richtige URL angepasst werden.
+
 ## Konfigurationsdatein:
 - ..\mysite\configure_newsletter_keys.py ..\mysite\newsletter_keys.py
 - ..\mysite\configure_privat_settings.py ..\mysite\privat_settings.py

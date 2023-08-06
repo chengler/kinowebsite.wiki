@@ -58,6 +58,9 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - `git pull` <- sollte nichts passieren!
 - `git checkout bug/#18`
  - `git pull origin bug/#18`
+- Webserver neu starten z.B.
+    -  `passenger-config restart-app`
+    - service apache2 relaod
 - testen
 - `git checkout main`
 - wenn nein, zurück zum entwickeln

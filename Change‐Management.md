@@ -61,9 +61,10 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - Webserver neu starten z.B.
     -  `passenger-config restart-app`
     - service apache2 relaod
+- db backup
 - testen
-- `git checkout main`
 - wenn nein, zurück zum entwickeln
+    - `git checkout main`
  - wenn ja
     - `git merge bug/#18`
     - `git branch -d bug/#18`

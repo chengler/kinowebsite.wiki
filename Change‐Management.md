@@ -36,7 +36,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - (`git pull`)
  - coden
  - `git add .`  
- - `git commit` 
+ - `git commit` #18 erzeugt link zum Issue für weitere Infos
 - gut genug zum testen?
   -  `git push --set-upstream origin bug/#18`
   - (`git push`)

@@ -65,7 +65,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - testen
 - wenn nein, zurück zum entwickeln
     - `git checkout main`
- - wenn ja
+- wenn ja
     - `git merge bug/#18`
     - `git branch -d bug/#18`
     - `git push git@github.com:/chengler/kinowebsite`

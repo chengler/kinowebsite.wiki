@@ -54,28 +54,24 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - `git pull` <- Repository aktualisieren
  - `git checkout bug/#18`<- auf Branch wechseln
  - `git pull origin bug/#18`
-- testen
-- `git checkout main`
+- testen erfolgreich
+    - `git checkout main`
+    - `git merge bug/#18`
+    - `git push git@github.com:/chengler/kinowebsite`
 - wenn nein, zurück zur Entwicklungsumgebung
 
 ## deployen
 -  `git status`
-- Datenbank sichern
-- `git pull` <- sollte nichts passieren!
-- `git checkout bug/#18`
- - `git pull origin bug/#18`
+- Datenbank sichern `cp db.sqlite3 db.sqlite3.back`        
+- `git pull` 
 - Webserver neu starten z.B.
     -  `passenger-config restart-app`
     - service apache2 relaod
-- db backup
-- testen
-- wenn nein, zurück zum entwickeln
-    - `git checkout main`
-- wenn ja
-    - `git merge bug/#18`
-    - `git branch -d bug/#18`
-    - `git push git@github.com:/chengler/kinowebsite`
-    - Bug schließen [Issue #18](https://github.com/chengler/kinowebsite/issues/18)
-   - `git pull` in lokal und dev
+- testen und bei Problemen, 
+    - Datenbank zurückspielen
+    - `git reset` (--hard)
+    - u.U. .gitignore reseten
+- Bug schließen [Issue #18](https://github.com/chengler/kinowebsite/issues/18)
+
 
 Hintergrundinfo: https://git-scm.com/book/de/v2/Git-Branching-Einfaches-Branching-und-Merging

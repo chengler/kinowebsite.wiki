@@ -66,6 +66,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 
 ## deployen
 -  `git status`
+- in `mysite/privat_settings.py` `MAINTENANCE_MODE = True # None True`
 - Datenbank sichern `cp -v db.sqlite3 db.sqlite3.back`        
 - `git pull` 
 - Webserver neu starten z.B.

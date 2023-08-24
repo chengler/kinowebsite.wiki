@@ -62,7 +62,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 
 ## deployen
 -  `git status`
-- Datenbank sichern `cp db.sqlite3 db.sqlite3.back`        
+- Datenbank sichern `cp -v db.sqlite3 db.sqlite3.back`        
 - `git pull` 
 - Webserver neu starten z.B.
     -  `passenger-config restart-app`

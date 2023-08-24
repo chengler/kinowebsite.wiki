@@ -27,8 +27,8 @@ Gibt es mehrere Flyer, die im gleichen Monat enden, muss das Prefix unterschiedl
 ## zur QR Code Erstellung
 1. der Pfad zur Datei ist immer der gleiche `https://kino-wunderbar.de/media/flyer/`
 2. der erste Teil des Namens ist beliebig. z.B. `kino`
+3. der zweite Teil des Namens ergibt sich aus dem Monat der letzten Veranstaltung im Flyer. z.B. _2312.pdf
 
-
-
+## Backend
 
 ![grafik](https://github.com/chengler/kinowebsite/assets/18613366/49676ca6-e981-4f08-869a-d55f3658c778)

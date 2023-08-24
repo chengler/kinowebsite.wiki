@@ -10,6 +10,12 @@ Werden die Klassen in models.py erweitert ist auch ein Datenbankupdate nötig.
 2. python manage.py makemigrations filme
 3. python manage.py migrate
 
+Wird .gitignore verändert:
+1. `git rm -rf --cached .`
+2. `git add .`
+3. `git commit -m ".gitignore geändert"`
+
+
 ## Namenskonvention GitHub Branch `<Abkürzung>/#<int Issue>`
 
 - Abkürzungen

@@ -30,5 +30,6 @@ Gibt es mehrere Flyer, die im gleichen Monat enden, muss das Prefix unterschiedl
 3. der zweite Teil des Namens ergibt sich aus dem Monat der letzten Veranstaltung im Flyer. z.B. _2312.pdf
 
 ## Backend
+Neue Flyer werden über `https://hostname.xyz/admin/filme/flyer/add/` hochgeladen
 
 ![grafik](https://github.com/chengler/kinowebsite/assets/18613366/49676ca6-e981-4f08-869a-d55f3658c778)

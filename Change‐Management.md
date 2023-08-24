@@ -10,6 +10,9 @@ Werden die Klassen in models.py erweitert ist auch ein Datenbankupdate nötig.
 2. python manage.py makemigrations filme
 3. python manage.py migrate
 
+
+[u.U ist auch ein `python manage.py migrate --run-syncdb` nötig](https://stackoverflow.com/questions/25771755/django-operationalerror-no-such-table)
+
 Wird .gitignore verändert:
 1. `git rm -rf --cached .`
 2. `git add .`

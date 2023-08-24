@@ -61,6 +61,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
     - `git checkout main`
     - `git merge <bug/#18>`
     - `git push git@github.com:/chengler/kinowebsite`
+    - auf der Entwicklungsumgebung `checkout main`, `pull `und testen
 - wenn nein, zurück zur Entwicklungsumgebung
 
 ## deployen

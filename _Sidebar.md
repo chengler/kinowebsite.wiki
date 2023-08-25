@@ -13,7 +13,7 @@
     - [Flyer-zum-Download](https://github.com/chengler/kinowebsite/wiki/Flyer-zum-Download)
 - Entwicklung
     - [Übersicht](https://github.com/chengler/kinowebsite/wiki/Übersicht)
-    - [Übersicht](https://github.com/chengler/kinowebsite/wiki/Rollen)
+    - [Rollen](https://github.com/chengler/kinowebsite/wiki/Rollen)
     - [Change‐Management](https://github.com/chengler/kinowebsite/wiki/Change‐Management)
 
 

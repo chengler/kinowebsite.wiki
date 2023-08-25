@@ -19,7 +19,7 @@ Wird .gitignore verändert:
 3. `git commit -m ".gitignore geändert"`
 
 
-## Namenskonvention GitHub Branch `<Abkürzung>/#<int Issue>`
+## Namenskonvention GitHub Branch `<Abkürzung>/#<int Issue>[-<Stichwort>]`
 
 - Abkürzungen
  - `wip       `Works in progress; stuff I know won't be finished soon

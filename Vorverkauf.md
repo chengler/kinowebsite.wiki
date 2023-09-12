@@ -11,4 +11,7 @@ Setze intern den Haken bei Vorverkauf
 
 ![grafik](https://github.com/chengler/kinowebsite/assets/18613366/2ff101f2-ba27-4898-be73-e673816252f2)
 
+## 3. Konfiguration
+[Issue 32](https://github.com/chengler/kinowebsite/issues/32)
+
 

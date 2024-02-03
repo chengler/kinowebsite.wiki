@@ -6,7 +6,7 @@ Die empfohlene Dateistruktur besteht aus einem Hauptverzeichnis mit zwei Unterve
     - `kinowebseite` # Das Django/Python Projekt
 ## ``python3.11`  ohne virtuelle Umgebung
 [Bookworm_Upgrade hostsharing](https://wiki.hostsharing.net/index.php?title=Anpassungen_von_Anwendungen_nach_Debian_Bookworm_Upgrade#Anpassungen_an_Python-Anwendungen)
-- [https://wiki.hostsharing.net/index.php?title=Eigenes_Python_installieren](Python 3.11.7 kompilieren)
+- [Python 3.11.7 kompilieren](https://wiki.hostsharing.net/index.php?title=Eigenes_Python_installieren])
 - In die `.profile` 
     - `export PYTHONIOENCODING=utf-8`
     - `export PATH= $HOME/Python3.11.7/bin:`

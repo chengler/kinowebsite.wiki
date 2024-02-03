@@ -1,9 +1,9 @@
 # zur Installation
-Die empfohlene Dateistruktur besteht aus einem Hauptverzeichnis mit zwei Unterverzeichnissen
-- `Hauptverzeichnis`
+Die empfohlene Dateistruktur besteht aus dem Verzeichniss kinowebsite und einem installierten python 3.11.7.
+    - `kinowebseite` # Das Django/Python Projekt
     - `python3.11`   # ohne virtuelle Umgebung
     - `pythonenv`    # Python 3.11 als virtuelle Umgebung
-    - `kinowebseite` # Das Django/Python Projekt
+
 ## ``python3.11`  ohne virtuelle Umgebung
 [Bookworm_Upgrade hostsharing](https://wiki.hostsharing.net/index.php?title=Anpassungen_von_Anwendungen_nach_Debian_Bookworm_Upgrade#Anpassungen_an_Python-Anwendungen)
 - [Python 3.11.7 kompilieren](https://wiki.hostsharing.net/index.php?title=Eigenes_Python_installieren])

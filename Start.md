@@ -11,6 +11,7 @@ Die empfohlene Dateistruktur besteht aus einem Hauptverzeichnis mit zwei Unterve
     - `export PATH= $HOME/Python3.11.7/bin:`
     - `export PATH= $HOME/.local/bin:`
 - .htacces anpassen
+    - `SetEnv PYTHONPATH $HOME/kinowebsite`
 - passenger im hsadmin konfigurieren
 
 

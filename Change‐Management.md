@@ -53,6 +53,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
   - `git checkout main`
 
 ## testen (dev Server)
+- den aktuellen stand von der Live site holen- z.B. über ein skript `getVarData.sh`
 -  `git status`
 - `git pull` <- Repository aktualisieren
  - `git checkout bug/#18`<- auf Branch wechseln

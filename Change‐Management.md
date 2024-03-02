@@ -72,7 +72,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
 - `git pull` 
 - Webserver neu starten z.B.
     -  `passenger-config restart-app`
-    - service apache2 relaod
+    - service apache2 reload
 - testen und bei Problemen, 
     - Datenbank zurückspielen
     - `git reset` (--hard)

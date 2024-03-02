@@ -60,7 +60,7 @@ Ein kurzer Kommentar beim Issue #18 wäre schön.
  - `git pull origin bug/#18`
 - testen erfolgreich
     - `git checkout main`
-    - `git merge <bug/#18>`
+    - `git merge bug/#18`
     - `git push git@github.com:/chengler/kinowebsite`
     - auf der Entwicklungsumgebung  `pull `und testen
 - wenn nein, zurück zur Entwicklungsumgebung
